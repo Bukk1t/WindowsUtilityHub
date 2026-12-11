@@ -974,6 +974,7 @@ Tools for improving audio quality, managing sound devices, and customizing Windo
 | [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | ⭐ | 🆓 | 🔓 | 🟢 Easy | Modern Windows volume mixer with per-application audio controls. |
 | [FxSound](https://www.fxsound.com/) | ⭐ | 🆓 | ❌ | 🟢 Easy | Simple audio enhancement tool with equalizer presets and sound improvements. |
 | [SteelSeries Sonar](https://steelseries.com/gg/sonar) | ⭐ | 🆓 | ❌ | 🟢 Easy | Gaming-focused audio mixer with microphone filters and custom profiles. |
+| [Klakk](https://tryklakk.com/en/windows/) | — | 💳 | ❌ | — | Adds mechanical keyboard sounds while typing in Windows apps. Three-day trial from first launch, then US$6.99 once plus applicable tax. |
 
 ---
 
